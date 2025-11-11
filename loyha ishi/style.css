@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa;
+  color: #333;
+  padding: 40px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.subtitle {
+  color: #999;
+  letter-spacing: 1px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.l2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buttons .active,
+.buttons button:hover {
+  background: #ff6464;
+  color: #fff;
+  border-color: #ff6464;
+}
+
+.select-search {
+  display: flex;
+  gap: 10px;
+}
+
+select,
+input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.blog1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card .meta {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.card .desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ff6464;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.btn:hover {
+  color: #e33b3b;
+}
+
+
+.blue { background: #d7efff; }
+.gray { background: #f5f5f5; }
+.yellow { background: #fff6b3; }
+.white { background: #ffffff; }
+.green { background: #d9fff0; }
+.purple { background: #e8ddff; }
+.pink { background: #ffe1ec; }
+
+.pagination {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.pagination a {
+  display: inline-block;
+  margin: 0 5px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.pagination a.active,
+.pagination a:hover {
+  background: #ff6464;
+  color: #fff;
+}
+
+img{
+    width: 200px;
+}
